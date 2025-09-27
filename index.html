@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task </title>
+    <style>
+        table,
+        td,
+        th {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <input id="name" type="text" placeholder="Name">
+    <input id=lastname type="text" placeholder="Last Name">
+    <input id="age" type="text" placeholder="age">
+    <input id="no" type="text" placeholder="Mobile Number">
+    <button onclick="showData()">Submit</button>
+    <table class="table">
+        <tr>
+            <th>Name</th>
+            <th>last Name</th>
+            <th>age</th>
+            <th>Number</th>
+        </tr>
+
+    </table>
+
+
+    <input id=add type="text">
+    <button onclick="add()">Add Name</button>
+    <ul class="list">
+
+    </ul>
+    <script>
+        function showData() {
+            let name = document.getElementById("name").value;
+            let lastName = document.getElementById("lastname").value;
+            let age = document.getElementById("age").value;
+            let no = document.getElementById("no").value;
+            console.log(name)
+            console.log(lastName)
+            console.log(age)
+            console.log(no)
+       
+            let table = document.querySelector(".table")
+         let a= table.innerHTML += `
+            <tr>
+                <td>${name}</td>
+                <td>${lastName}</td>
+                <td>${age}</td>
+                <td>${no}</td>
+            </tr>`;
+            let tableData = [];
+    let rows = table.rows;
+    
+    for (let row of rows) {
+        let rowData = {
+            Name: row.cells[0].textContent,
+            LastName: row.cells[1].textContent,
+            Age: row.cells[2].textContent,
+            No: row.cells[3].textContent
+        };
+        tableData.push(rowData);
+    }
+
+    console.table(tableData);
+        }
+
+        function add() {
+            let add = document.querySelector("#add").value;
+            let list = document.querySelector(".list");
+            list.innerHTML += `<li>${add}</li>`;
+
+
+            
+        }
+
+    </script>
+</body>
+
+</html>

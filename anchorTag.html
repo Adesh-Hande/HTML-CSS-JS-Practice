@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anchor Tag</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            list-style: none;
+            border: 2px solid red;
+        }
+
+        nav ul li {
+            border: 1px solid beige;
+            padding: 5px 20px;
+
+        }
+
+        div {
+            width: 100%;
+            height: 100vh;
+            border: 2px solid red;
+            margin: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 25px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <a href="#First" target="_blank">
+                <li>1</li>
+            </a>
+            <a href="#Second" target="_self">
+                <li>2</li>
+            </a> 
+            <a href="#Third" target="">
+                <li>3</li>
+            </a>
+             <a href="#Forth">
+                <li>4</li>
+            </a> 
+            <a href="#Fifth">
+                <li>5</li>
+            </a>
+        </ul>
+    </nav>
+    <div id="First" >1</div>
+    <div id="Second">2</div>
+    <div id="Third">3</div>
+    <div id="Forth">4</div>
+    <div></div>
+    <div id="Fifth">5</div>
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Underline with ::before</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    p.underline {
+      position: relative;
+      display: inline-block;
+      font-size: 20px;
+      margin: 40px;
+      /* background-color: red; */
+      /* width: 100%; */
+      border: 2px solid red;
+    }
+
+    p.underline::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0px;
+      width: 100%;
+      height: 2px;
+      background-color: black;
+    }
+
+    p:nth-child(2) {
+      display: inline-block;
+      color: red;
+      border: 2px solid red;
+      /* text-decoration: underline; */
+
+    }
+
+    img {
+      /* display: block; */
+      border: 2px solid red;
+
+    }
+
+    div:nth-child(2){
+      display: inline-block;
+      color: red;
+     border: 2px solid red;
+    }
+  </style>
+</head>
+
+<body>
+  <p class="underline">This paragraph has an underline using ::before.</p>
+  <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero aliquid accusamus quo placeat tenetur veritatis,
+    dolores sint facere distincti</p>
+  <!-- <a style="border: 2px solid red;" href="https://google.com" alt="error"> </a> -->
+  <img src="" alt="error">
+  <div>
+  <div>
+    1
+  </div>
+  <div>
+    2
+  </div>
+  <img src="" alt="error">
+  <div>3</div></div>
+</body>
+
+</html>
